@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#170b29">
+    <title>Princess Hockey 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>💗 CISD ganhar prêmios</h1>
+        <p>SE chegar até no nivel 20 tera direito a saldo de 1000kz</p>
+    </header>
+
+    <div class="controls">
+        <button id="restart-btn">↻ Reiniciar</button>
+        <button id="pause-btn">Ⅱ Pausar</button>
+    </div>
+
+    <section class="score-container">
+        <div class="score-section ai-section">
+            <span>👑 CISD</span>
+            <div class="score" id="aiScore">0</div>
+        </div>
+
+        <div class="score-section player-section">
+            <span>💖 VOCÊ</span>
+            <div class="score" id="playerScore">0</div>
+        </div>
+    </section>
+
+    <main class="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div class="game-status" id="gameStatus">
+            💕 Toque na bola para começar!
+        </div>
+
+        <div class="game-over" id="gameOver">
+            <div class="result-card">
+                <div class="crown">👑</div>
+                <h2 id="winnerText">Você venceu!</h2>
+                <p>Continue brilhando, princesa! ✨</p>
+                <button id="restart-game">💗 Jogar novamente</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        Denilsom João Dombo autor
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
